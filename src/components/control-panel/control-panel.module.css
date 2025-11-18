@@ -1,0 +1,27 @@
+.controlPanel{
+	display: flex;
+	height: 25px;
+	border-bottom: 2px solid #444;
+	padding: 0 10px 10px 10px;
+}
+
+.search{
+	width: 100%;
+
+}
+
+.sortingButton{
+	width: 25px;
+	height: 25px;
+	display: block;
+	align-self:center;
+	margin: 0 10px;
+
+}
+
+.addButton{
+	width: 25px;
+	height: 25px;
+	/* align-self: center; */
+
+}
